@@ -1,5 +1,9 @@
-image::file:///C:/Users/USER/Pictures/programacion/g1.png
-image::file:///C:/Users/USER/Pictures/programacion/g2.png[RobotWorld]
-image::file:///C:/Users/USER/Pictures/programacion/g3.png[RobotWorld]
-image::file:///C:/Users/USER/Pictures/programacion/g4.png[RobotWorld]
-image::file:///C:/Users/USER/Pictures/programacion/g5.png[Block]
+1) image::file:///C:/Users/USER/Pictures/programacion/g1.png
+
+2) image::file:///C:/Users/USER/Pictures/programacion/g2.png[RobotWorld]
+
+3) image::file:///C:/Users/USER/Pictures/programacion/g3.png[RobotWorld]
+
+4) image::file:///C:/Users/USER/Pictures/programacion/g4.png[RobotWorld]
+
+5) image::file:///C:/Users/USER/Pictures/programacion/g5.png[Block]
