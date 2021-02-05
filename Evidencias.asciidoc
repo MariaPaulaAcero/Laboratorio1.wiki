@@ -1,9 +1,2 @@
-1) image::file:///C:/Users/USER/Pictures/programacion/g1.png
+<a href="https://imgur.com/JeAV7Fy"><img src="https://i.imgur.com/JeAV7Fy.png" title="source: imgur.com" /></a>
 
-2) image::file:///C:/Users/USER/Pictures/programacion/g2.png[RobotWorld]
-
-3) image::file:///C:/Users/USER/Pictures/programacion/g3.png[RobotWorld]
-
-4) image::file:///C:/Users/USER/Pictures/programacion/g4.png[RobotWorld]
-
-5) image::file:///C:/Users/USER/Pictures/programacion/g5.png[Block]
